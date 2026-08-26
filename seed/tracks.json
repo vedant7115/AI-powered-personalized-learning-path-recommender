@@ -1,0 +1,36 @@
+{
+  "backend_developer": {
+    "nodes": [
+      "python_basics",
+      "advanced_python",
+      "sql_fundamentals",
+      "relational_databases",
+      "auth",
+      "fastapi",
+      "docker",
+      "kubernetes"
+    ],
+    "prerequisites": {
+      "advanced_python": ["python_basics"],
+      "relational_databases": ["sql_fundamentals"],
+      "fastapi": ["advanced_python"],
+      "auth": ["fastapi", "relational_databases"],
+      "docker": ["fastapi"],
+      "kubernetes": ["docker"]
+    }
+  },
+  "data_analyst": {
+    "nodes": [
+      "python_basics",
+      "sql_fundamentals",
+      "pandas",
+      "data_visualization",
+      "machine_learning"
+    ],
+    "prerequisites": {
+      "pandas": ["python_basics"],
+      "data_visualization": ["pandas"],
+      "machine_learning": ["data_visualization", "sql_fundamentals"]
+    }
+  }
+}

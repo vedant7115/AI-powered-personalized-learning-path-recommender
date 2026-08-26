@@ -1,0 +1,233 @@
+[
+  {
+    "resource_id": "res_1",
+    "title": "Python for Beginners - Full Course",
+    "skill_node": "python_basics",
+    "difficulty": "beginner",
+    "url": "https://www.youtube.com/watch?v=rfscVS0vtbw"
+  },
+  {
+    "resource_id": "res_2",
+    "title": "Automate the Boring Stuff with Python",
+    "skill_node": "python_basics",
+    "difficulty": "beginner",
+    "url": "https://automatetheboringstuff.com/"
+  },
+  {
+    "resource_id": "res_3",
+    "title": "Python Crash Course (Book)",
+    "skill_node": "python_basics",
+    "difficulty": "beginner",
+    "url": "https://ehmatthes.github.io/pcc/"
+  },
+  {
+    "resource_id": "res_4",
+    "title": "Fluent Python",
+    "skill_node": "advanced_python",
+    "difficulty": "advanced",
+    "url": "https://www.oreilly.com/library/view/fluent-python-2nd/9781492056348/"
+  },
+  {
+    "resource_id": "res_5",
+    "title": "Real Python - Advanced Topics",
+    "skill_node": "advanced_python",
+    "difficulty": "advanced",
+    "url": "https://realpython.com/tutorials/advanced/"
+  },
+  {
+    "resource_id": "res_6",
+    "title": "Python Generators and Iterators",
+    "skill_node": "advanced_python",
+    "difficulty": "intermediate",
+    "url": "https://realpython.com/introduction-to-python-generators/"
+  },
+  {
+    "resource_id": "res_7",
+    "title": "SQL Tutorial - Full Database Course",
+    "skill_node": "sql_fundamentals",
+    "difficulty": "beginner",
+    "url": "https://www.youtube.com/watch?v=HXV3zeJZ1EQ"
+  },
+  {
+    "resource_id": "res_8",
+    "title": "W3Schools SQL Tutorial",
+    "skill_node": "sql_fundamentals",
+    "difficulty": "beginner",
+    "url": "https://www.w3schools.com/sql/"
+  },
+  {
+    "resource_id": "res_9",
+    "title": "Select Star SQL",
+    "skill_node": "sql_fundamentals",
+    "difficulty": "beginner",
+    "url": "https://selectstarsql.com/"
+  },
+  {
+    "resource_id": "res_10",
+    "title": "PostgreSQL Tutorial",
+    "skill_node": "relational_databases",
+    "difficulty": "intermediate",
+    "url": "https://www.postgresqltutorial.com/"
+  },
+  {
+    "resource_id": "res_11",
+    "title": "Database Design Tutorial",
+    "skill_node": "relational_databases",
+    "difficulty": "intermediate",
+    "url": "https://www.youtube.com/watch?v=ztHopE5Wnpc"
+  },
+  {
+    "resource_id": "res_12",
+    "title": "Use The Index, Luke",
+    "skill_node": "relational_databases",
+    "difficulty": "advanced",
+    "url": "https://use-the-index-luke.com/"
+  },
+  {
+    "resource_id": "res_13",
+    "title": "OAuth 2.0 and OpenID Connect",
+    "skill_node": "auth",
+    "difficulty": "intermediate",
+    "url": "https://www.youtube.com/watch?v=996OiexHze0"
+  },
+  {
+    "resource_id": "res_14",
+    "title": "JWT Auth in FastAPI",
+    "skill_node": "auth",
+    "difficulty": "intermediate",
+    "url": "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/"
+  },
+  {
+    "resource_id": "res_15",
+    "title": "Auth0 Documentation",
+    "skill_node": "auth",
+    "difficulty": "intermediate",
+    "url": "https://auth0.com/docs"
+  },
+  {
+    "resource_id": "res_16",
+    "title": "FastAPI Official Docs",
+    "skill_node": "fastapi",
+    "difficulty": "intermediate",
+    "url": "https://fastapi.tiangolo.com/"
+  },
+  {
+    "resource_id": "res_17",
+    "title": "FastAPI Course - Building APIs",
+    "skill_node": "fastapi",
+    "difficulty": "intermediate",
+    "url": "https://www.youtube.com/watch?v=0sOvCWFmrtA"
+  },
+  {
+    "resource_id": "res_18",
+    "title": "Test-Driven Development with FastAPI",
+    "skill_node": "fastapi",
+    "difficulty": "advanced",
+    "url": "https://testdriven.io/courses/tdd-fastapi/"
+  },
+  {
+    "resource_id": "res_19",
+    "title": "Docker Crash Course for Absolute Beginners",
+    "skill_node": "docker",
+    "difficulty": "beginner",
+    "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo"
+  },
+  {
+    "resource_id": "res_20",
+    "title": "Docker Curriculum",
+    "skill_node": "docker",
+    "difficulty": "beginner",
+    "url": "https://docker-curriculum.com/"
+  },
+  {
+    "resource_id": "res_21",
+    "title": "Best Practices for Writing Dockerfiles",
+    "skill_node": "docker",
+    "difficulty": "intermediate",
+    "url": "https://docs.docker.com/develop/develop-images/dockerfile_best-practices/"
+  },
+  {
+    "resource_id": "res_22",
+    "title": "Kubernetes Crash Course for Absolute Beginners",
+    "skill_node": "kubernetes",
+    "difficulty": "intermediate",
+    "url": "https://www.youtube.com/watch?v=X48VuDVv0do"
+  },
+  {
+    "resource_id": "res_23",
+    "title": "Kubernetes Official Tutorials",
+    "skill_node": "kubernetes",
+    "difficulty": "intermediate",
+    "url": "https://kubernetes.io/docs/tutorials/"
+  },
+  {
+    "resource_id": "res_24",
+    "title": "EKS Workshop",
+    "skill_node": "kubernetes",
+    "difficulty": "advanced",
+    "url": "https://www.eksworkshop.com/"
+  },
+  {
+    "resource_id": "res_25",
+    "title": "Pandas Data Science Tutorial",
+    "skill_node": "pandas",
+    "difficulty": "intermediate",
+    "url": "https://www.youtube.com/watch?v=zyG83Z_uR7A"
+  },
+  {
+    "resource_id": "res_26",
+    "title": "Pandas Official Documentation",
+    "skill_node": "pandas",
+    "difficulty": "intermediate",
+    "url": "https://pandas.pydata.org/docs/"
+  },
+  {
+    "resource_id": "res_27",
+    "title": "Kaggle Pandas Course",
+    "skill_node": "pandas",
+    "difficulty": "beginner",
+    "url": "https://www.kaggle.com/learn/pandas"
+  },
+  {
+    "resource_id": "res_28",
+    "title": "Matplotlib Crash Course",
+    "skill_node": "data_visualization",
+    "difficulty": "beginner",
+    "url": "https://www.youtube.com/watch?v=3Xc3CA655Ls"
+  },
+  {
+    "resource_id": "res_29",
+    "title": "Seaborn Tutorial",
+    "skill_node": "data_visualization",
+    "difficulty": "intermediate",
+    "url": "https://seaborn.pydata.org/tutorial.html"
+  },
+  {
+    "resource_id": "res_30",
+    "title": "Data Visualization with Python (freeCodeCamp)",
+    "skill_node": "data_visualization",
+    "difficulty": "intermediate",
+    "url": "https://www.freecodecamp.org/learn/data-analysis-with-python/"
+  },
+  {
+    "resource_id": "res_31",
+    "title": "Machine Learning for Everybody",
+    "skill_node": "machine_learning",
+    "difficulty": "beginner",
+    "url": "https://www.youtube.com/watch?v=i_LwzRmA_08"
+  },
+  {
+    "resource_id": "res_32",
+    "title": "Scikit-Learn Crash Course",
+    "skill_node": "machine_learning",
+    "difficulty": "intermediate",
+    "url": "https://www.youtube.com/watch?v=0B5eIE_1vpU"
+  },
+  {
+    "resource_id": "res_33",
+    "title": "Fast.ai Practical Deep Learning",
+    "skill_node": "machine_learning",
+    "difficulty": "advanced",
+    "url": "https://course.fast.ai/"
+  }
+]
