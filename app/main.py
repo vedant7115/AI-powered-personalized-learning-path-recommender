@@ -1,3 +1,10 @@
+import os
+from dotenv import load_dotenv
+
+# Explicitly point to app/.env since uvicorn is run from the root directory
+env_path = os.path.join(os.path.dirname(__file__), ".env")
+load_dotenv(env_path)
+
 from fastapi import FastAPI
 from pydantic import BaseModel
 from typing import List
@@ -7,6 +14,7 @@ from app.orchestrator import mod_profile, mod_gap, mod_retrieve, mod_sequence, m
 
 # Force initialization of the embeddings module during startup
 import app.embeddings
+from app.llm import get_llm_client, DEFAULT_MODEL
 
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -35,6 +43,19 @@ class ExplainInput(BaseModel):
     path: LearningPath
     profile: Profile
     gap_report: GapReport
+
+@app.get("/health")
+def health_check():
+    """Endpoint to verify system and inference engine health."""
+    status = {"api": "online", "llm_engine": "offline", "model": DEFAULT_MODEL}
+    try:
+        # Quick ping to Groq to verify the API key is active
+        client = get_llm_client()
+        client.models.list()
+        status["llm_engine"] = "online"
+    except Exception as e:
+        status["error"] = str(e)
+    return status
 
 @app.post("/profile", response_model=Profile)
 def extract_profile_endpoint(data: ConversationInput):

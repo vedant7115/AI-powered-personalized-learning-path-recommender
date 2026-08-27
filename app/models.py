@@ -45,11 +45,14 @@ class Explanations(BaseModel):
 
 class UpdatedPath(BaseModel):
     new_profile: Profile
+    new_gap_report: GapReport
     new_path: LearningPath
     new_explanations: Explanations
 
+from typing import List, Optional, Dict, Any
+
 class FeedbackRequest(BaseModel):
-    feedback: str
+    feedback: Dict[str, Any]
     current_path: LearningPath
     profile: Profile
     gap_report: GapReport

@@ -44,28 +44,28 @@ export default function ChatPanel() {
   };
 
   return (
-    <div className="max-w-2xl mx-auto space-y-6">
+    <div className="max-w-3xl mx-auto space-y-8 py-12">
       <div className="flex items-center justify-between">
-        <h2 className="text-2xl font-semibold tracking-tight text-zinc-100">
+        <h2 className="text-3xl font-display font-bold tracking-tight text-text-primary">
           Tell us about your background
         </h2>
-        <Button variant="ghost" onClick={() => setTrack(null)}>
+        <Button variant="ghost" onClick={() => setTrack(null)} className="text-accent-blue hover:text-blue-400 hover:bg-transparent">
           Change Track
         </Button>
       </div>
       
-      <Card className="border-zinc-800 bg-zinc-900/50">
-        <CardHeader>
-          <CardTitle>What do you already know?</CardTitle>
-          <CardDescription>
+      <Card className="border border-surface bg-surface shadow-2xl rounded-2xl">
+        <CardHeader className="pb-4">
+          <CardTitle className="font-display text-2xl text-text-primary">What do you already know?</CardTitle>
+          <CardDescription className="text-text-muted text-base mt-2">
             Briefly describe your current skills, prior courses, and your learning goals. 
             Keep it natural — we will analyze this to build your custom path.
           </CardDescription>
         </CardHeader>
         <CardContent>
-          <form onSubmit={handleSubmit} className="space-y-4">
+          <form onSubmit={handleSubmit} className="space-y-6">
             <textarea
-              className="w-full h-32 p-3 bg-zinc-950 border border-zinc-800 rounded-md text-zinc-200 placeholder:text-zinc-600 focus:outline-none focus:ring-2 focus:ring-primary resize-none"
+              className="w-full h-40 p-4 bg-bg-main border border-surface rounded-xl text-text-primary placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-accent-blue resize-none font-sans text-lg shadow-inner"
               placeholder="e.g. I know some basic Python and I took a database class in college, but I've never built a real API before. I want to become a backend engineer."
               value={text}
               onChange={(e) => setText(e.target.value)}
@@ -74,7 +74,7 @@ export default function ChatPanel() {
             
             {error && <div className="text-red-400 text-sm">{error}</div>}
             
-            <Button type="submit" disabled={isLoading || !text.trim()} className="w-full">
+            <Button type="submit" disabled={isLoading || !text.trim()} className="w-full bg-accent-amber text-bg-main font-semibold text-lg py-6 rounded-xl hover:brightness-110 transition-all shadow-lg cursor-pointer">
               {isLoading ? "Analyzing & Generating Path..." : "Generate Learning Path"}
             </Button>
           </form>

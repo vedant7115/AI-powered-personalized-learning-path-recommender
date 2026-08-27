@@ -38,12 +38,12 @@ def extract_profile(conversation_text: str) -> Profile:
         lower_text = conversation_text.lower()
         
         # Simple heuristics
-        if re.search(r'know\s+(python|sql|java|c\+\+|javascript)', lower_text):
-            match = re.search(r'know\s+(python|sql|java|c\+\+|javascript)', lower_text)
+        if re.search(r'know.*?\b(python|sql|java|c\+\+|javascript)\b', lower_text):
+            match = re.search(r'know.*?\b(python|sql|java|c\+\+|javascript)\b', lower_text)
             current_skills.append(match.group(1))
             
-        if re.search(r'(want to learn|need to learn|gap in)\s+(machine learning|react|backend|frontend)', lower_text):
-            match = re.search(r'(want to learn|need to learn|gap in)\s+(machine learning|react|backend|frontend)', lower_text)
+        if re.search(r'(want|need|gap).*?\b(machine learning|react|backend|frontend)\b', lower_text):
+            match = re.search(r'(want|need|gap).*?\b(machine learning|react|backend|frontend)\b', lower_text)
             explicit_gaps.append(match.group(2))
             
         profile = Profile(

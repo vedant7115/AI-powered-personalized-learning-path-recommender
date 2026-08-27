@@ -8,7 +8,7 @@ from app.pipeline import retrieve as retrieve_module
 from app.pipeline import sequence as sequence_module
 from app.pipeline import explain as explain_module
 
-def adapt_path(feedback: str, current_path: LearningPath, profile: Profile, gap_report: GapReport) -> UpdatedPath:
+def adapt_path(feedback: dict, current_path: LearningPath, profile: Profile, gap_report: GapReport) -> UpdatedPath:
     """Modifies the profile/gaps based on feedback and regenerates the path."""
     
     system_prompt = """
@@ -23,8 +23,13 @@ def adapt_path(feedback: str, current_path: LearningPath, profile: Profile, gap_
     }
     """
     
+    # If it's a dict like {"milestone_id": "...", "status": "..."}, format it as a sentence.
+    feedback_str = json.dumps(feedback)
+    if "milestone_id" in feedback and "status" in feedback:
+        feedback_str = f"User marked milestone '{feedback['milestone_id']}' as '{feedback['status']}'."
+
     context = {
-        "feedback": feedback,
+        "feedback": feedback_str,
         "current_skills": profile.current_skills,
         "explicit_gaps": profile.explicit_gaps
     }
@@ -54,6 +59,7 @@ def adapt_path(feedback: str, current_path: LearningPath, profile: Profile, gap_
     
     return UpdatedPath(
         new_profile=profile,
+        new_gap_report=new_gap_report,
         new_path=new_path,
         new_explanations=new_explanations
     )

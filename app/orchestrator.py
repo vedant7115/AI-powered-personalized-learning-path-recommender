@@ -18,6 +18,7 @@ def generate_full_path(conversation_text: str, target_track: str) -> UpdatedPath
     
     return UpdatedPath(
         new_profile=profile,
+        new_gap_report=gap_report,
         new_path=path,
         new_explanations=explanations
     )
