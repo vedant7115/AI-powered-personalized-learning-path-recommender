@@ -12,8 +12,6 @@ from typing import List
 from app.models import Profile, GapReport, Candidate, LearningPath, Explanations, UpdatedPath, FeedbackRequest
 from app.orchestrator import mod_profile, mod_gap, mod_retrieve, mod_sequence, mod_explain, mod_adapt, generate_full_path
 
-# Force initialization of the embeddings module during startup
-import app.embeddings
 from app.llm import get_llm_client, DEFAULT_MODEL
 
 from fastapi.middleware.cors import CORSMiddleware

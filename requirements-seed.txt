@@ -1,0 +1,3 @@
+# Only needed for local re-seeding (seed_db.py / seed/seed_db.py)
+# Do NOT install this on Render — it pulls in torch (~2GB) and causes OOM
+sentence-transformers>=3.0.0
