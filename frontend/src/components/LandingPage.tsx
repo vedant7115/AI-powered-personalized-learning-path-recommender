@@ -52,6 +52,8 @@ function ArchNode({ label, sub, icon: Icon, status, color }: {
   );
 }
 
+import { apiUrl } from "@/lib/api";
+
 function Arrow() {
   return (
     <div className="flex items-center">
@@ -67,8 +69,7 @@ export default function LandingPage({ onStart }: LandingPageProps) {
   useEffect(() => {
     const fetchHealth = async () => {
       try {
-        const baseUrl = process.env.NEXT_PUBLIC_API_BASE_URL || "http://localhost:8000";
-        const res = await fetch(`${baseUrl}/health`);
+        const res = await fetch(apiUrl("/health"));
         setHealth(await res.json());
       } catch {
         setHealth({ api: "offline", llm_engine: "offline", error: "Backend unreachable" });

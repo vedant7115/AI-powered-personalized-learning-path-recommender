@@ -8,6 +8,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { AlertCircle, Bot, Cpu, RefreshCw, Zap } from "lucide-react";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
+import { apiUrl } from "@/lib/api";
 
 export default function Dashboard() {
   const { profile, gapReport, learningPath, explanations, setGenerationResult, setTrack } = useLearning();
@@ -26,8 +27,7 @@ export default function Dashboard() {
     // (We rely on the backend to return the true new state, but for a split second it feels better)
     
     try {
-      const baseUrl = process.env.NEXT_PUBLIC_API_BASE_URL || "http://localhost:8000";
-      const response = await fetch(`${baseUrl}/adapt`, {
+      const response = await fetch(apiUrl("/adapt"), {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

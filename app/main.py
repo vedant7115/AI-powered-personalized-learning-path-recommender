@@ -44,10 +44,15 @@ class ExplainInput(BaseModel):
     profile: Profile
     gap_report: GapReport
 
+@app.get("/")
+def root():
+    """Root ping endpoint."""
+    return {"status": "ok", "message": "KAKSHA Learning Path Recommender API"}
+
 @app.get("/health")
 def health_check():
     """Endpoint to verify system and inference engine health."""
-    status = {"api": "online", "llm_engine": "offline", "model": DEFAULT_MODEL}
+    status = {"status": "ok", "api": "online", "llm_engine": "offline", "model": DEFAULT_MODEL}
     try:
         # Quick ping to Groq to verify the API key is active
         client = get_llm_client()

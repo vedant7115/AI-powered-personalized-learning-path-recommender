@@ -5,6 +5,8 @@ import { useLearning } from "@/context/LearningContext";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 
+import { apiUrl } from "@/lib/api";
+
 export default function ChatPanel() {
   const { track, setTrack, isLoading, setIsLoading, setGenerationResult } = useLearning();
   const [text, setText] = useState("");
@@ -18,8 +20,7 @@ export default function ChatPanel() {
     setError(null);
     
     try {
-      const baseUrl = process.env.NEXT_PUBLIC_API_BASE_URL || "http://localhost:8000";
-      const response = await fetch(`${baseUrl}/generate-path`, {
+      const response = await fetch(apiUrl("/generate-path"), {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
